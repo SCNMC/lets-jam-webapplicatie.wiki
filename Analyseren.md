@@ -8,6 +8,26 @@
 
 ### Prismic
 
+# MOSCOW
+
+**Must have**
+- Homepagina 
+- Detailpagina
+- Aanmeld formulier 
+- Agenda
+
+**Should have**
+
+- Email naar gebruiker 
+- Animaties met greensock
+
+**Could have**
+
+- Review schrijven over een we love web sessie
+
+**Wont have**
+
+
 # Job stories
 
 **Wanneer** ik de website bezoek **wil ik** een introductie **zodat** ik weet waar de website over gaat.
