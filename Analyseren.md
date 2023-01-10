@@ -14,4 +14,6 @@
 
 **Wanneer** ik de homepagina bezoek **wil ik** de stappen zien in het process om mij te kunnen aanmelden **zodat** makkelijk kan navigeren naar het aanmeld formulier. 
 
-**Wanneer**
+**Wanneer** ik op een we love web sessie klik **wil ik** naar een detail pagina doorgestuurd worden **zodat** ik hierover meer informatie kan lezen.
+
+**Wanneer** ik interesse heb in een we love web sessie **wil ik** mij kunnen aanmelden via een formulier **zodat** ik de sessie kan bijwonen.
