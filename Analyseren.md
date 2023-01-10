@@ -29,6 +29,9 @@
 
 # Definitions of done
 
+- Website is responsive
+- Website is getest 
+- Website heeft de huisstijl van de opdrachtgever (afwijken heeft een onderbouwing nodig)
 
 
 
