@@ -44,3 +44,5 @@
 **Wanneer** ik op een we love web sessie klik **wil ik** naar een detail pagina doorgestuurd worden **zodat** ik hierover meer informatie kan lezen.
 
 **Wanneer** ik interesse heb in een we love web sessie **wil ik** mij kunnen aanmelden via een formulier **zodat** ik de sessie kan bijwonen.
+
+**Wanneer** ik de agenda pagina bezoek **wil ik** een overzicht hebben van alle we love web sessies **zodat** ik een keuze kan maken van welke sessie ik wil bezoeken
