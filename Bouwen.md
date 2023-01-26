@@ -44,7 +44,13 @@ Omdat ik ervoor wou zorgen dat mensen zich zouden kunnen aanmelden voor een we l
 
 Dit is natuurlijk een tijdelijke oplossing. Ik zou graag gebruik willen maken van een cms zoals hygraph waar dit beter gemanaged kan worden. 
 
+# Greensock
 
+
+Ik heb een klein beetje gebruik gemaakt van gsap om een loader te maken met een transition aan het begin van mijn pagina. Het was erg prettig werken met gsap omdat het makkelijk te leren is en snel toe te passen is. 
+
+## Voorbeeld loader
+<img width="295" alt="Schermafbeelding 2023-01-27 om 00 02 30" src="https://user-images.githubusercontent.com/90189750/214970085-7dc3f885-3dba-4987-aa8a-94a4674aa49f.png">
 
 
 
