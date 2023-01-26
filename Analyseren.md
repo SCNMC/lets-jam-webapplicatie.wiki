@@ -4,9 +4,13 @@
 
 ### Sveltekit
 
+Mijn keuze voor sveltekit is omdat ik dit prettig vind werken. Het heeft een fijne developer experience. Ook de samenwerking met sveltekit en prismic werkt heel goed. Er zijn voldoende resources om hiermee een project mee te kunnen maken. Verder is de perfomance goed bij sveltekit wat al fijn meegenomen is. 
+
 ## CMS of bestaande api
 
 ### Prismic
+
+Ik heb voor Primisc gekozen omdat prismic een gebruiksvriendelijke interface heeft voor gebruikers. Iemand van buitenaf hoeft geen technische kennis te hebben om prismic te gebruiken. Daarom is Prismic handig om te gebruiken voor het inbrengen van data.
 
 # MOSCOW
 
