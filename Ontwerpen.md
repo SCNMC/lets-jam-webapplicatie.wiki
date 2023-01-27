@@ -37,6 +37,10 @@
 
 <img width="821" alt="Schermafbeelding 2023-01-26 om 23 20 42" src="https://user-images.githubusercontent.com/90189750/214963849-205880fe-1955-4260-8a20-b9eed1e1b06f.png">
 
+## Finale design met meer elementen huisstijl
+
+<img width="821" alt="Schermafbeelding 2023-01-27 om 18 06 16" src="https://user-images.githubusercontent.com/90189750/215149481-5936ceaf-ed84-4f6e-b19f-5141834d2264.png">
+
 
 ## Activity diagram voor session card
 
@@ -45,4 +49,7 @@
 
 # Data model voor Prismic
 <img width="596" alt="Schermafbeelding 2023-01-26 om 23 23 32" src="https://user-images.githubusercontent.com/90189750/214964300-aaabb417-1703-4ed2-8f4d-44978e181f4a.png">
+
+
+
 
