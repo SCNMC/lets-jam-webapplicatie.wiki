@@ -19,7 +19,7 @@
 ### Mobile
 <img width="390" alt="Schermafbeelding 2023-01-13 om 10 00 45" src="https://user-images.githubusercontent.com/90189750/212280118-1c4bcfb4-d380-4960-bd4c-7f4f0b60cfa1.png">
 
-**Feedback:** Op school heb ik feedback gevraagd op mijn ontwerp om dit beter te kunnen maken. Ik heb de volgende feedback gekregen.
+### **Feedback:** Op school heb ik feedback gevraagd op mijn ontwerp om dit beter te kunnen maken. Ik heb de volgende feedback gekregen.
 - Afbeelding toevoegen het is nu heel clean
 - Hoek shape toevoegen om wat meer naar de huisstijl te luisteren
 - Icoontjes toevoegen die ook op de fdnd website staan (♥)
